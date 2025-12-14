@@ -14,8 +14,8 @@ Phik - корреляционный анализ
 
 ## 🚀 Установка и запуск
 1. Клонирование репозитория
-bashgit clone https://github.com/yourusername/yandex-afisha-analysis.git
-cd yandex-afisha-analysis
+bashgit clone git@github.com:NECROshizo/afisha_analyse_project.git
+cd afisha_analyse_project
 2. Создание виртуального окружения
 bashpython -m venv venv
 source venv/bin/activate  # для Linux/Mac
