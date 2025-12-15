@@ -11,13 +11,13 @@
 * Исследование экономики заказа (средний чек, количество билетов).
 
 ## 🔧 Технологический стек
-Python 3.12+
-Pandas - обработка и анализ данных
-NumPy - численные вычисления
-Matplotlib & Seaborn - визуализация
-SQLAlchemy - работа с базой данных
-SciPy - статистический анализ
-Phik - корреляционный анализ
+Python 3.12+  
+Pandas - обработка и анализ данных  
+NumPy - численные вычисления  
+Matplotlib & Seaborn - визуализация  
+SQLAlchemy - работа с базой данных  
+SciPy - статистический анализ  
+Phik - корреляционный анализ  
 
 ## 📊 Ключевые выводы
 По результатам анализа 290 тыс. транзакций были получены следующие инсайты:
@@ -37,18 +37,28 @@ Phik - корреляционный анализ
 
 ## 🚀 Установка и запуск
 1. Клонирование репозитория
-bashgit clone https://github.com/yourusername/yandex-afisha-analysis.git
-cd yandex-afisha-analysis
+```bash
+git clone git@github.com:NECROshizo/afisha_analyse_project.git
+cd afisha_analyse_project
+```
 2. Создание виртуального окружения
-bashpython -m venv venv
+```bash
+python -m venv venv
 source venv/bin/activate  # для Linux/Mac
 # или
 venv\Scripts\activate  # для Windows
+```
 3. Установка зависимостей
-bashpip install -r requirements.txt
-4. Настройка переменных окружения
+```bash
+pip install -r requirements.txt
+```
+5. Настройка переменных окружения
 Создайте файл .env на основе .env.example и заполните данные для подключения к базе данных:
-bashcp .env.example .env
+```bash
+cp .env.example .env
+```
 # Отредактируйте .env, добавив свои учетные данные
 5. Запуск Jupyter Notebook
-bashjupyter notebook
+```bash
+jupyter notebook
+```
